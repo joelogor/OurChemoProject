@@ -1,0 +1,11 @@
+package ng.ourChemo.dtos.requests;
+
+import lombok.Data;
+
+@Data
+public class DeleteDrugRequest {
+    private int id;
+    private String name;
+    private String brand;
+
+}

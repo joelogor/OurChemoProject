@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AIDiffSettings">
+    <option name="showAIDiff" value="false" />
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="dbd8745c-fa30-4894-bebd-e16ca3203b2d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/ourChemo.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../FireDril/Taskone.java" beforeDir="false" afterPath="$PROJECT_DIR$/../FireDril/Taskone.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../NokiaPhone/NokiaPhone.java" beforeDir="false" afterPath="$PROJECT_DIR$/../NokiaPhone/NokiaPhone.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../TouchGrass/LeapYears.java" beforeDir="false" afterPath="$PROJECT_DIR$/../TouchGrass/LeapYears.java" afterDir="false" />
@@ -14,23 +21,120 @@
       <change beforePath="$PROJECT_DIR$/../javaOop/test/dataStructure/MyStackTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../javaOop/test/dataStructure/MyStackTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../javaOop/test/diary/DiaryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../javaOop/test/diary/DiaryTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../littleLoop/NumberDivisibleBy30.java" beforeDir="false" afterPath="$PROJECT_DIR$/../littleLoop/NumberDivisibleBy30.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ourChemo.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/models/DispensedDrug.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/models/DispensedDrug.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/models/DispensedDrugs.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/models/DispensedDrugs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/models/Drug.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/models/Drug.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/models/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/models/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugsRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugsRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/DispensedDrugsRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/data/repositories/UserRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/dtos/requests/RegisterUserRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/dtos/requests/RegisterUserRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/dtos/responses/RegisterUserResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/dtos/responses/RegisterUserResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/services/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/services/AuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/services/AuthServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/services/AuthServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/services/ChemistService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/services/ChemistServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ng/ourChemo/utils/Mapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ng/ourChemo/utils/Mapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/ng/ourChemo/data/repositories/UserRepositoryImplTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/test/ng/ourChemo/data/repositories/UserRepositoryImplTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/ng/ourChemo/dtos/requests/RegisterUserRequestTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/ng/ourChemo/dtos/responses/RegisterUserResponseTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/ng/ourChemo/services/AuthServiceImplTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/test/ng/ourChemo/services/AuthServiceImplTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/ng/ourChemo/services/ChemistServiceImplTest.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/USER/OneDrive/Documents/JAVA_TASKS/ourChemo" value="3GOrQRzITw4eHpfxDQdAhm5d5Tx" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="107" />
+  </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="TestNG Test Class" />
         <option value="Interface" />
         <option value="Class" />
-        <option value="TestNG Test Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.101360902326152E-277" />
+      <entry key="S2" value="9.767351725095845E-70" />
+      <entry key="S5" value="2.4961989211051524E-28" />
+      <entry key="S10" value="1.6660700185928926E-14" />
+      <entry key="S30" value="3.4684805256088205E-5" />
+      <entry key="S60" value="0.008107187931200452" />
+      <entry key="M2" value="0.12644508214112446" />
+      <entry key="M5" value="0.6952792337395401" />
+      <entry key="M10" value="1.75539786984928" />
+      <entry key="M15" value="3.1063456209528795" />
+      <entry key="M30" value="7.622064572617596" />
+      <entry key="H1" value="15.90691452942147" />
+      <entry key="H2" value="28.49806932497743" />
+      <entry key="H4" value="42.941566499690424" />
+      <entry key="D1" value="83.7381415558534" />
+      <entry key="W1" value="340.3780308617469" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000541031419856" />
+      <entry key="S2" value="1.1525125637840279" />
+      <entry key="S5" value="1.4713269236442525" />
+      <entry key="S10" value="1.6865325364790515" />
+      <entry key="S30" value="1.8822575419411334" />
+      <entry key="S60" value="1.9569982882606218" />
+      <entry key="M2" value="2.266607718155875" />
+      <entry key="M5" value="3.939136725010903" />
+      <entry key="M10" value="6.006951493182846" />
+      <entry key="M15" value="7.446138736841902" />
+      <entry key="M30" value="11.145120256048019" />
+      <entry key="H1" value="18.21128990297428" />
+      <entry key="H2" value="30.129233957981146" />
+      <entry key="H4" value="44.82330270270643" />
+      <entry key="D1" value="81.73974953673982" />
+      <entry key="W1" value="334.54013080473214" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.5913595806048644E-15" />
+      <entry key="MS500" value="0.0013732619197657308" />
+      <entry key="S2" value="0.25598896369902063" />
+      <entry key="S5" value="0.849886506025827" />
+      <entry key="S10" value="1.2960414999915597" />
+      <entry key="S30" value="1.7285195679348944" />
+      <entry key="S60" value="1.8829981288907578" />
+      <entry key="M2" value="2.3348813270420887" />
+      <entry key="M5" value="4.574067858857472" />
+      <entry key="M10" value="7.709438472216726" />
+      <entry key="M15" value="10.505921426461615" />
+      <entry key="M30" value="18.729153131698666" />
+      <entry key="H1" value="34.0857807455063" />
+      <entry key="H2" value="58.60056132644493" />
+      <entry key="H4" value="87.7454823558289" />
+      <entry key="D1" value="165.47237759621112" />
+      <entry key="W1" value="674.914875858482" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -40,41 +144,93 @@
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
   </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="ensemble" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Downloaded.Files.Path.Enabled": "true",
+    "Maven.ourChemo [org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.Annotations": "false",
     "Repository.Attach.JavaDocs": "true",
-    "Repository.Attach.Sources": "true",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.OurChemoApplication.executor": "Run",
+    "TestNG.AuthServiceImplTest.executor": "Run",
+    "TestNG.AuthServiceImplTest.loginDetailsEnteredIsCorrected_userIsLoggedInTest.executor": "Run",
+    "TestNG.AuthServiceImplTest.registerChemist_countIsOneTest.executor": "Run",
+    "TestNG.AuthServiceImplTest.registerStoresUserAndNormalizesUsername.executor": "Run",
+    "TestNG.AuthServiceImplTest.testRegisterChemist.executor": "Run",
     "TestNG.DispensedDrugRepositoryImplTest.executor": "Run",
     "TestNG.DispensedDrugsRepositoryImplTest.executor": "Run",
+    "TestNG.DrugInventoryServicesImplTest.aNddedOneDrug_drugCountIsOneTest.executor": "Run",
+    "TestNG.DrugInventoryServicesImplTest.addDrugReturnsInventoryAndPriceDetails.executor": "Run",
+    "TestNG.DrugInventoryServicesImplTest.addedOneDrug_drugCountIsOneTest.executor": "Run",
+    "TestNG.DrugInventoryServicesImplTest.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.newDrugRepo_FindDrugByID_returns_Drug_countIsOne.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.newRepoShouldBeAbleToSaveMoreThanOneNewDrugs_CountIsNumberOfNewDrugs.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.saveTwoDrug_deleteByID_findDrugReturnsNull.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.saveTwoDrugs_deleteAll_findDrugReturnsNull.executor": "Run",
+    "TestNG.DrugRepositoryImplTest.saveTwoDrugs_findById_returnsSavedDrug.executor": "Run",
     "TestNG.UserRepositoryImplTest.executor": "Run",
     "TestNG.UserRepositoryImplTest.saveNewUser_countIsOneTest.executor": "Run",
+    "TestNG.UserRepositoryImplTest.saveUserCountIsOne_findByUsername.executor": "Run",
+    "TestNG.UserRepositoryImplTest.updateUser_findUserByid_returns_updatedUser.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "TestNG",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.TestNG": "",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/USER/OneDrive/Documents/JAVA_TASKS/ourChemo/test/ng/ourChemo/data/repositories",
+    "last_opened_file_path": "C:/Users/USER/OneDrive/Documents/JAVA_TASKS/ourChemo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/USER/OneDrive/Documents/JAVA_TASKS/ourChemo/src/Main.java",
+    "onboarding.tips.debug.path": "C:/Users/USER/OneDrive/Documents/JAVA_TASKS/RideHai;ingApp/Ride Hailing App/src/Main.java",
     "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "advanced.settings",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
+    "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
+      <recent name="ng.ourChemo.dtos.requests" />
+      <recent name="ng.ourChemo.exceptions" />
+      <recent name="ng.ourChemo.dtos.responses" />
+      <recent name="ng.ourChemo.dtos" />
       <recent name="ng.ourChemo.data.repositories" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
@@ -83,30 +239,48 @@
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\USER\OneDrive\Documents\JAVA_TASKS\ourChemo\src" />
+      <recent name="C:\Users\USER\OneDrive\Documents\JAVA_TASKS\RideHai;ingApp\rideHailingApp\src\ng\rideHailingApp" />
+    </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="ng.ourChemo.data.repositories" />
     </key>
     <key name="CreateTestDialog.RecentsKey">
       <recent name="ng.ourChemo.services" />
+      <recent name="ng.ourChemo.data.repositories" />
       <recent name="ng.ourChemo.dtos.responses" />
       <recent name="ng.ourChemo.dtos.requests" />
-      <recent name="ng.ourChemo.data.repositories" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="ng.ourChemo.data.repositories" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.DispensedDrugRepositoryImplTest">
-    <configuration name="DispensedDrugRepositoryImplTest" type="TestNG" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Spring Boot.OurChemoApplication">
+    <configuration name="OurChemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
       <module name="ourChemo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="ng.ourChemo.OurChemoApplication" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ng.ourChemo.data.repositories.DispensedDrugsRepositoryImpl" />
+          <option name="PATTERN" value="ng.ourChemo.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="ng.ourChemo.data.repositories" />
-      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.data.repositories.DispensedDrugRepositoryImplTest" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AuthServiceImplTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="ourChemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ng.ourChemo.services.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ng.ourChemo.services" />
+      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.services.AuthServiceImplTest" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -114,16 +288,34 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DispensedDrugsRepositoryImplTest" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="AuthServiceImplTest.registerStoresUserAndNormalizesUsername" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="ourChemo" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ng.ourChemo.data.repositories.*" />
+          <option name="PATTERN" value="ng.ourChemo.services.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="ng.ourChemo.data.repositories" />
-      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.data.repositories.DispensedDrugsRepositoryImplTest" />
+      <option name="PACKAGE_NAME" value="ng.ourChemo.services" />
+      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.services.AuthServiceImplTest" />
+      <option name="METHOD_NAME" value="registerStoresUserAndNormalizesUsername" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DrugInventoryServicesImplTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="ourChemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ng.ourChemo.services.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ng.ourChemo.services" />
+      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.services.DrugInventoryServicesImplTest" />
       <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
@@ -131,28 +323,17 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UserRepositoryImplTest" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="DrugInventoryServicesImplTest.addDrugReturnsInventoryAndPriceDetails" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="ourChemo" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ng.ourChemo.data.repositories.DispensedDrugsRepositoryImpl" />
+          <option name="PATTERN" value="ng.ourChemo.services.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="ng.ourChemo.data.repositories" />
-      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.data.repositories.UserRepositoryImplTest" />
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="UserRepositoryImplTest.saveNewUser_countIsOneTest" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="ourChemo" />
-      <option name="PACKAGE_NAME" value="" />
-      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.data.repositories.UserRepositoryImplTest" />
-      <option name="METHOD_NAME" value="saveNewUser_countIsOneTest" />
+      <option name="PACKAGE_NAME" value="ng.ourChemo.services" />
+      <option name="MAIN_CLASS_NAME" value="ng.ourChemo.services.DrugInventoryServicesImplTest" />
+      <option name="METHOD_NAME" value="addDrugReturnsInventoryAndPriceDetails" />
       <option name="TEST_OBJECT" value="METHOD" />
       <properties />
       <listeners />
@@ -162,18 +343,19 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.DispensedDrugRepositoryImplTest" />
-        <item itemvalue="TestNG.UserRepositoryImplTest" />
-        <item itemvalue="TestNG.UserRepositoryImplTest.saveNewUser_countIsOneTest" />
-        <item itemvalue="TestNG.DispensedDrugsRepositoryImplTest" />
+        <item itemvalue="Spring Boot.OurChemoApplication" />
+        <item itemvalue="TestNG.DrugInventoryServicesImplTest" />
+        <item itemvalue="TestNG.DrugInventoryServicesImplTest.addDrugReturnsInventoryAndPriceDetails" />
+        <item itemvalue="TestNG.AuthServiceImplTest" />
+        <item itemvalue="TestNG.AuthServiceImplTest.registerStoresUserAndNormalizesUsername" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
       </set>
     </attachedChunks>
   </component>
@@ -189,7 +371,10 @@
       <workItem from="1783953024488" duration="880000" />
       <workItem from="1783975155847" duration="68000" />
       <workItem from="1783975420554" duration="7961000" />
-      <workItem from="1784120195155" duration="65270000" />
+      <workItem from="1784120195155" duration="66048000" />
+      <workItem from="1784708232003" duration="11596000" />
+      <workItem from="1784780569934" duration="16116000" />
+      <workItem from="1785169817139" duration="4239000" />
     </task>
     <servers />
   </component>
@@ -201,8 +386,8 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/test/ng/ourChemo/data/repositories/UserRepositoryImplTest.java</url>
-          <line>16</line>
-          <properties class="ng.ourChemo.data.repositories.UserRepositoryImplTest">
+          <line>25</line>
+          <properties class="ng.ourChemo.data.repositories.UserRepositoryImplTest" method="saveNewUser_countIsOneTest">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -212,6 +397,16 @@
           <url>file://$PROJECT_DIR$/test/ng/ourChemo/data/repositories/DispensedDrugRepositoryImplTest.java</url>
           <line>108</line>
           <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ng/ourChemo/utils/Mapper.java</url>
+          <line>29</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../RideHai;ingApp/rideHailingApp/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="5" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

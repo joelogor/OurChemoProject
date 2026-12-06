@@ -1,90 +1,59 @@
 package ng.ourChemo.data.repositories;
 
 import ng.ourChemo.data.models.DispensedDrug;
-import ng.ourChemo.data.models.DispensedDrugs;
-import ng.ourChemo.data.models.User;
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
+@Repository
 public class DispensedDrugRepositoryImpl implements DispensedDrugRepository {
-    private List<DispensedDrug> dispensedDrugList = new ArrayList<>();
-    private int count;
-    int idCounter;
+    private final List<DispensedDrug> dispensedDrugs = new ArrayList<>();
+    private int nextId;
+
     @Override
     public DispensedDrug save(DispensedDrug dispensedDrug) {
-        if(isNew(dispensedDrug))saveNew(dispensedDrug);
-        else {
-            update(dispensedDrug);
+        Objects.requireNonNull(dispensedDrug, "dispensed drug must not be null");
+        if (dispensedDrug.getId() == 0) {
+            dispensedDrug.setId(++nextId);
+        } else {
+            nextId = Math.max(nextId, dispensedDrug.getId());
         }
-        count++;
+        for (int i = 0; i < dispensedDrugs.size(); i++) {
+            if (dispensedDrugs.get(i).getId() == dispensedDrug.getId()) {
+                dispensedDrugs.set(i, dispensedDrug);
+                return dispensedDrug;
+            }
+        }
+        dispensedDrugs.add(dispensedDrug);
         return dispensedDrug;
-
     }
-
 
     @Override
     public void delete(DispensedDrug dispensedDrug) {
-
-        dispensedDrugList.remove(dispensedDrug);
-        count--;
-
+        if (dispensedDrug != null) {
+            dispensedDrugs.removeIf(existing -> existing.getId() == dispensedDrug.getId());
+        }
     }
-
 
     @Override
     public void deleteAll() {
-        dispensedDrugList.clear();
-
-
+        dispensedDrugs.clear();
+        nextId = 0;
     }
 
     @Override
     public long count() {
-        return dispensedDrugList.size();
+        return dispensedDrugs.size();
     }
 
     @Override
     public DispensedDrug findById(int id) {
-        for(DispensedDrug dispensedDrug:dispensedDrugList)
-            if(dispensedDrug.getId() == id)return dispensedDrug;
-        return null;
-    }
-    @Override
-    public User save(User user) {
-        return null;
-    }
-
-    @Override
-    public void delete(User user) {
-
+        return dispensedDrugs.stream().filter(drug -> drug.getId() == id).findFirst().orElse(null);
     }
 
     public boolean isEmpty() {
-        if(dispensedDrugList.isEmpty())return true;
-        return false;
-    }
-
-    public boolean isNew(DispensedDrug dispensedDrug) {
-        return dispensedDrug.getId() == 0;
-
-    }
-    public void saveNew(DispensedDrug dispensedDrug){
-
-        dispensedDrug.setId(++idCounter);
-        dispensedDrugList.add(dispensedDrug);
-
-    }
-    public void update(DispensedDrug dispensedDrug){
-        deleteById(dispensedDrug.getId());
-        dispensedDrugList.add(dispensedDrug);
-    }
-
-    private void deleteById(int id) {
-        for(DispensedDrug dispensedDrug: dispensedDrugList){
-            if(dispensedDrug.getId() == id)dispensedDrugList.remove(dispensedDrug);
-            return;
-        }
-
+        return dispensedDrugs.isEmpty();
     }
 }

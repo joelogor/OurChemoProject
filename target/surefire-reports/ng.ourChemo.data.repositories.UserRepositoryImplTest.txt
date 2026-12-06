@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: ng.ourChemo.data.repositories.UserRepositoryImplTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 s -- in ng.ourChemo.data.repositories.UserRepositoryImplTest

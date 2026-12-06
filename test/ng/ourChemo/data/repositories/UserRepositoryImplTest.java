@@ -1,29 +1,38 @@
 package ng.ourChemo.data.repositories;
 
 import ng.ourChemo.data.models.User;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import static org.testng.AssertJUnit.assertEquals;
 
 public class UserRepositoryImplTest {
+    UserRepository userRepository;
+
+    @BeforeMethod
+    public void Setup(){
+        userRepository = new UserRepositoryImpl();
+        userRepository.deleteAll();
+
+    }
 
     @Test
     public void newRepositoryShouldBeEmptyTest(){
 
-        UserRepository userRepository = new UserRepositoryImpl();
+
         assertEquals(0,userRepository.count());
     }
     @Test
     public void saveNewUser_countIsOneTest(){
 
-        UserRepository userRepository = new UserRepositoryImpl();
+
         User user = new User("joel", "1234", "Joel Ebuka");
         userRepository.save(user);
         assertEquals(1,userRepository.count());
     }
     @Test
     public void newUserRepo_FindUserByID_returns_User() {
-        UserRepository userRepository = new UserRepositoryImpl();
+
         User user = new User("joel", "1234", "Joel Ebuka");
         userRepository.save(user);
         assertEquals(1, userRepository.count());
@@ -34,17 +43,19 @@ public class UserRepositoryImplTest {
 
     @Test
     public void updateUser_findUserByid_returns_updatedUser() {
-        UserRepository userRepository = new UserRepositoryImpl();
+
         User user = new User("joel", "1234", "Joel Ebuka");
         userRepository.save(user);
         assertEquals(1, userRepository.count());
 
-        User userTwo = new User("joel", "1234", "Joel Ebuka");
+        User userTwo = new User("joel1", "1234", "Joel2 Ebuka");
         userRepository.save(userTwo);
         assertEquals(2, userRepository.count());
+        int id = user.getId();
 
         userRepository.save(user);
-        assertEquals(user, userRepository.findById(1));
+
+        assertEquals(user, userRepository.findById(id));
         assertEquals(2, userRepository.count());
     }
 
@@ -84,10 +95,9 @@ public class UserRepositoryImplTest {
         UserRepositoryImpl userRepository = new UserRepositoryImpl();
         User user = new User("joel", "1234", "Joel Ebuka");
         userRepository.save(user);
-        assertEquals("joel", userRepository.findByUsername("joel"));
+        assertEquals(user, userRepository.findByUsername("joel"));
 
-        
+
     }
 
 }
-
